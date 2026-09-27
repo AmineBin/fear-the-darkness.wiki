@@ -1,3 +1,5 @@
+**Notez que les commit précédents ne sont pas présent dans le devblog car il a été ajouté tard dans la création du projet. Cependant ils seront ajoutés par la suite**
+
 Système de lampe.
 Batterie : 
 Lors ce que la batterie descend sous un certain pourcentage, la lampe se mettra à clignoter aléatoirement pour indiquer au joueur qu'il faut recharger la lampe.
